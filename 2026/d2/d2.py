@@ -1,0 +1,1 @@
+(lambda arr: (lambda D: print(*[sum(6 if i == tmp else (i - tmp) % 6 for tmp, i in zip([0] + arr, arr)), D[0]*6+5+(D[-1]-1)*6+5+(D[-2]-1)*6+4+(D[-4]-1)*6+5+(D[-5]-1)*6]))([arr.count(i) for i in range(6)]))(list(map(lambda s: "roygbv".index(s), open(__import__("sys").argv[1]).read().strip())))
